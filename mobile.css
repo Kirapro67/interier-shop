@@ -284,13 +284,17 @@
     grid-column: span 1;
   }
   .basket__form {
+    grid-column: span 1;
     width: 100%;
     max-width: 343px;
-    height: 556px;
+    height: auto;
+    min-height: auto;
     padding: 32px 20px;
     border-radius: 20px;
     box-sizing: border-box;
     justify-content: flex-start;
+    justify-self: center;
+    margin: 0 auto;
     gap: 32px;
   }
   .basket__item {

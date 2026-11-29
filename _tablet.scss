@@ -118,9 +118,11 @@
     .basket__form {
         grid-column: span 1;
         min-height: 580px;
-        width: 380px;
-        justify-self: start;
+        width: 100%;
+        max-width: 380px;
+        justify-self: center;
         justify-content: flex-start;
+        height: auto;
     }
 
     .footer__container {

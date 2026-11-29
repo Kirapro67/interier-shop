@@ -21,7 +21,7 @@ a {
 
 .main {
   padding-top: 64px;
-  padding-bottom: 64px;
+  padding-bottom: 0;
 }
 
 .header {
@@ -43,7 +43,7 @@ a {
   border: 1px solid white;
   border-radius: 20px;
   background: transparent;
-  padding-left: 32px;
+  padding: 0 32px;
   outline: none;
   color: white;
   font-family: "Montserrat", sans-serif;
@@ -65,6 +65,14 @@ a {
 .header__link {
   font-size: 16px;
   color: white;
+  text-decoration: none;
+  transition: -webkit-text-decoration 0.3s ease;
+  transition: text-decoration 0.3s ease;
+  transition: text-decoration 0.3s ease, -webkit-text-decoration 0.3s ease;
+}
+
+.header__link:hover {
+  text-decoration: underline;
 }
 
 .hero-page {
@@ -199,7 +207,7 @@ a {
 }
 
 .categories {
-  margin-bottom: 32px;
+  margin-bottom: 0;
 }
 
 .categories__title {
@@ -316,7 +324,7 @@ a {
 }
 
 .catalog {
-  margin-bottom: 64px;
+  margin-bottom: 0;
 }
 
 .catalog__title {
@@ -335,7 +343,7 @@ a {
 .catalog-controls {
   display: flex;
   align-items: center;
-  gap: 32px;
+  gap: 10px;
 }
 
 .catalog__link {
@@ -679,6 +687,52 @@ a {
   margin-bottom: 16px;
 }
 
+.card__image-wrapper {
+  position: relative;
+  display: block;
+}
+
+.card__actions {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  display: flex;
+  gap: 10px;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s ease;
+  z-index: 10;
+}
+
+.offers__card:hover .card__actions,
+.catalog__card:hover .card__actions {
+  opacity: 1;
+  visibility: visible;
+}
+
+.card__action {
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.5));
+  transition: opacity 0.3s ease;
+}
+
+.card__action:hover {
+  opacity: 0.7;
+}
+
+.card__action svg path {
+  fill: #fff;
+}
+
 .catalog__product-title {
   font-weight: 500;
   font-size: 24px;
@@ -698,7 +752,7 @@ a {
 
 .footer {
   background: #F7F6F6;
-  padding-top: 32px;
+  padding-top: 24px;
   padding-bottom: 40px;
 }
 
@@ -714,7 +768,7 @@ a {
 
 .footer__heading {
   font-size: 24px;
-  font-weight: 600;
+  font-weight: 500;
   margin-bottom: 16px;
 }
 
@@ -730,6 +784,12 @@ a {
   font-size: 14px;
   color: #888;
   text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer__link:hover {
+  color: #000;
+  text-decoration: underline;
 }
 
 .footer__link-contact {
@@ -743,29 +803,45 @@ a {
   margin-top: 12px;
 }
 
+.footer__subscribe {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
 .footer__subscribe-text {
-  font-size: 14px;
-  font-weight: 500;
-  margin-bottom: 16px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgb(0, 0, 0);
+  margin-bottom: 0;
   white-space: nowrap;
 }
 
 .footer__subscribe-input {
   width: 260px;
-  height: 46px;
+  height: 40px;
   border: 1px solid #DED7D7;
-  border-radius: 20px;
-  padding-left: 24px;
-  margin-bottom: 12px;
+  border-radius: 16px;
+  padding: 0 24px;
+  font-family: inherit;
+  font-size: 12px;
+  background: #fff;
 }
 
 .footer__subscribe-button {
   width: 260px;
-  height: 46px;
+  height: 40px;
+  background: rgba(222, 215, 215, 0.41);
   border: none;
-  border-radius: 20px;
-  background: #fff;
+  border-radius: 16px;
   cursor: pointer;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 400;
+  color: #000;
 }
 
 .footer__subscribe-button:hover {
@@ -849,7 +925,7 @@ a {
   font-weight: 600;
   font-size: 64px;
   line-height: 70px;
-  padding-top: 70px;
+  margin-top: 50px;
   color: #fff;
 }
 
@@ -893,58 +969,117 @@ a {
 }
 
 .basket__form {
-  background: #f7f6f6;
+  width: 379px;
+  height: 556px;
+  box-sizing: border-box;
+  background: rgb(247, 246, 246);
   border-radius: 20px;
-  min-height: 400px;
-  grid-column: span 4;
-  padding: 32px;
+  padding: 42px 30px;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
+  justify-self: end;
+  grid-column: span 4;
 }
 
 .basket__form h3 {
   font-family: "Montserrat", sans-serif;
-  font-weight: 500;
+  font-weight: 700;
   font-size: 24px;
+  line-height: 100%;
   text-align: center;
-  margin-bottom: 32px;
+  margin: 0 0 40px 0;
 }
 
 .basket__form-fields {
+  width: 100%;
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 40px;
 }
 
 .basket__form-fields input {
-  padding: 8px 0;
+  width: 100%;
+  height: 20px;
+  padding: 0 0 3px 0;
+  box-sizing: border-box;
   border: none;
-  border-bottom: 1px solid #999;
+  border-bottom: 0.5px solid #999;
   background: transparent;
   font-family: "Montserrat", sans-serif;
   font-size: 14px;
   font-weight: 400;
   color: #000;
+  text-align: left;
 }
 
 .basket__form-fields input::-moz-placeholder {
   color: #888;
-  font-family: "Montserrat", sans-serif;
-  font-weight: 400;
-  font-size: 14px;
+  text-align: left;
 }
 
 .basket__form-fields input::placeholder {
   color: #888;
-  font-family: "Montserrat", sans-serif;
-  font-weight: 400;
-  font-size: 14px;
+  text-align: left;
 }
 
 .basket__form-fields input:focus {
   outline: none;
-  border-bottom: 2px solid #999;
+  border-bottom: 1px solid #999;
+}
+
+.basket__form > div:last-child {
+  width: 100%;
+  margin-top: 64px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.basket__total {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.basket__total-label {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+}
+
+.basket__total-price {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 100%;
+}
+
+.basket__checkout {
+  display: block;
+  width: 100%;
+  height: 40px;
+  padding: 0;
+  box-sizing: border-box;
+  border: 1px solid #000;
+  border-radius: 20px;
+  background: transparent;
+  color: #000;
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 100%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 0;
+}
+
+.basket__checkout:hover {
+  background: #000;
+  color: #fff;
 }
 
 .basket__name-box {
@@ -960,9 +1095,7 @@ a {
   font-weight: 400;
   font-size: 16px;
   color: #888;
-  text-transform: none;
   line-height: 100%;
-  letter-spacing: 0%;
 }
 
 .basket__name-box p:last-child {
@@ -994,7 +1127,7 @@ a {
   width: 173px;
   height: 173px;
   -o-object-fit: cover;
-  object-fit: cover;
+     object-fit: cover;
   border-radius: 0;
 }
 
@@ -1010,7 +1143,6 @@ a {
   font-weight: 500;
   font-size: 24px;
   line-height: 100%;
-  letter-spacing: 0%;
 }
 
 .basket__info .basket__description {
@@ -1018,7 +1150,6 @@ a {
   font-weight: 400;
   font-size: 14px;
   line-height: 100%;
-  letter-spacing: 0%;
   color: #888;
   max-width: 500px;
 }
@@ -1062,52 +1193,6 @@ a {
 
 .basket__quantity:focus {
   outline: 2px solid #000;
-}
-
-.basket__total {
-  display: flex;
-  justify-content: flex-end;
-  align-items: center;
-  gap: 8px;
-  padding-top: 20px;
-  margin-top: 32px;
-}
-
-.basket__total-label {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 400;
-  font-size: 24px;
-  line-height: 100%;
-  text-align: center;
-}
-
-.basket__total-price {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 600;
-  font-size: 24px;
-  line-height: 100%;
-  text-align: center;
-}
-
-.basket__checkout {
-  display: block;
-  width: 100%;
-  padding: 12px;
-  border: 1px solid #000;
-  border-radius: 30px;
-  background: transparent;
-  color: #000;
-  font-family: "Montserrat", sans-serif;
-  font-size: 16px;
-  font-weight: 500;
-  cursor: pointer;
-  transition: all 0.3s;
-  margin-top: 32px;
-}
-
-.basket__checkout:hover {
-  background: #000;
-  color: #fff;
 }
 
 .offers__link {
@@ -1228,7 +1313,7 @@ a {
   .heading-big {
     font-size: 48px;
     line-height: 54px;
-    padding-top: 50px;
+    padding-top: 80px;
   }
   .basket {
     grid-template-columns: 1fr;
@@ -1360,7 +1445,7 @@ a {
   .heading-big {
     font-size: 32px;
     line-height: 40px;
-    padding-top: 30px;
+    padding-top: 50px;
     text-align: center;
   }
   .basket {
@@ -1415,7 +1500,7 @@ a {
   }
   .footer__heading {
     font-size: 20px;
-    font-weight: 600;
+    font-weight: 500;
   }
   .footer__subscribe-input,
   .footer__subscribe-button {
@@ -1822,9 +1907,11 @@ a {
   .basket__form {
     grid-column: span 1;
     min-height: 580px;
-    width: 380px;
-    justify-self: start;
+    width: 100%;
+    max-width: 380px;
+    justify-self: center;
     justify-content: flex-start;
+    height: auto;
   }
   .footer__container {
     display: grid;
@@ -2148,13 +2235,17 @@ a {
     grid-column: span 1;
   }
   .basket__form {
+    grid-column: span 1;
     width: 100%;
     max-width: 343px;
-    height: 556px;
+    height: auto;
+    min-height: auto;
     padding: 32px 20px;
     border-radius: 20px;
     box-sizing: border-box;
     justify-content: flex-start;
+    justify-self: center;
+    margin: 0 auto;
     gap: 32px;
   }
   .basket__item {
@@ -2395,4 +2486,118 @@ a {
 
 .basket__total {
   border-top: none;
+}
+
+.basket__form {
+  width: 379px !important;
+  height: 556px !important;
+  min-height: 0 !important;
+  box-sizing: border-box !important;
+  background: #f7f6f6 !important;
+  border-radius: 20px !important;
+  padding: 42px 30px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-start !important;
+  justify-self: end !important;
+  grid-column: span 4 !important;
+}
+
+.basket__form h3 {
+  font-family: "Montserrat", sans-serif !important;
+  font-weight: 700 !important;
+  font-size: 24px !important;
+  line-height: 100% !important;
+  text-align: center !important;
+  margin: 0 0 40px 0 !important;
+}
+
+.basket__form-fields {
+  width: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 40px !important;
+  margin-top: 0 !important;
+}
+
+.basket__form-fields input {
+  width: 100% !important;
+  height: 20px !important;
+  padding: 0 0 3px 0 !important;
+  box-sizing: border-box !important;
+  border: none !important;
+  border-bottom: 0.5px solid #999 !important;
+  background: transparent !important;
+  font-family: "Montserrat", sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  color: #000 !important;
+  text-align: left !important;
+}
+
+.basket__form-fields input::-moz-placeholder {
+  color: #888 !important;
+  text-align: left !important;
+  opacity: 1 !important;
+}
+
+.basket__form-fields input::placeholder {
+  color: #888 !important;
+  text-align: left !important;
+  opacity: 1 !important;
+}
+
+.basket__form > div:last-child {
+  width: 100% !important;
+  margin-top: 64px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+}
+
+.basket__total {
+  width: 100% !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin-bottom: 18px !important;
+}
+
+.basket__total-label {
+  font-family: "Montserrat", sans-serif !important;
+  font-weight: 400 !important;
+  font-size: 24px !important;
+  line-height: 100% !important;
+}
+
+.basket__total-price {
+  font-family: "Montserrat", sans-serif !important;
+  font-weight: 500 !important;
+  font-size: 24px !important;
+  line-height: 100% !important;
+}
+
+.basket__checkout {
+  display: block !important;
+  width: 100% !important;
+  height: 40px !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  border: 1px solid #000 !important;
+  border-radius: 20px !important;
+  background: transparent !important;
+  color: #000 !important;
+  font-family: "Montserrat", sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  line-height: 100% !important;
+  cursor: pointer !important;
+  transition: all 0.3s ease !important;
+  margin-top: 0 !important;
+}
+
+.basket__checkout:hover {
+  background: #000 !important;
+  color: #fff !important;
 }/*# sourceMappingURL=style.css.map */
