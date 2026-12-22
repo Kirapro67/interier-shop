@@ -1,335 +1,286 @@
 .top-basket {
-    height: 400px;
-    padding-top: 16px;
-    background-image: url(images/rectangle1.png);
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+  height: 400px;
+  padding-top: 0;
+  background-image: url(images/rectangle1.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 .heading-big {
-    font-weight: 600;
-    font-size: 64px;
-    line-height: 70px;
-    padding-top: 70px;
-    color: #fff;
+  font-weight: 600;
+  font-size: 64px;
+  line-height: 70px;
+  margin-top: 110px;
+  color: #fff;
 }
 
 .basket {
-    display: grid;
-    grid-template-columns: repeat(12, 1fr);
-    gap: 32px;
-    margin-top: 64px;
-
-    &__content {
-        grid-column: span 8;
-    }
-
-    &__bottom-buttons {
-        grid-column: span 8;
-        display: flex;
-        justify-content: flex-start;
-        gap: 32px;
-        margin-top: 32px;
-        padding-top: 24px;
-        border-top: 1px solid #e5e5e5;
-    }
-
-    &__clear-btn, 
-    &__continue-btn {
-        background: transparent;
-        border: 1px solid #000;
-        border-radius: 50px;
-        padding: 10px 24px;
-        font-family: "Montserrat", sans-serif;
-        font-size: 14px;
-        font-weight: 400;
-        color: #000;
-        cursor: pointer;
-        text-decoration: none;
-        transition: all 0.3s;
-
-        &:hover {
-            background: #000;
-            color: #fff;
-        }
-    }
-
-    &__form {
-        background: #f7f6f6;
-        border-radius: 20px;
-        min-height: 400px;
-        grid-column: span 4;
-        padding: 32px;
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
-
-        h3 {
-            font-family: "Montserrat", sans-serif;
-            font-weight: 500;
-            font-size: 24px;
-            text-align: center;
-            margin-bottom: 32px;
-        }
-    }
-
-    &__form-fields {
-        display: flex;
-        flex-direction: column;
-        gap: 24px;
-
-        input {
-            padding: 8px 0;
-            border: none;
-            border-bottom: 1px solid #999;
-            background: transparent;
-            font-family: "Montserrat", sans-serif;
-            font-size: 14px;
-            font-weight: 400;
-            color: #000;
-
-            &::placeholder {
-                color: #888;
-                font-family: "Montserrat", sans-serif;
-                font-weight: 400;
-                font-size: 14px;
-            }
-
-            &:focus {
-                outline: none;
-                border-bottom: 2px solid #999;
-            }
-        }
-    }
-
-    &__name-box {
-        display: grid;
-        grid-template-columns: 3fr 1fr;
-        padding-bottom: 16px;
-        border-bottom: 1px solid #e5e5e5;
-        margin-bottom: 24px;
-
-        p {
-            font-family: "Montserrat", sans-serif;
-            font-weight: 400;
-            font-size: 16px;
-            color: #888;
-            text-transform: none;
-            line-height: 100%;
-            letter-spacing: 0%;
-
-            &:last-child {
-                text-align: center;
-            }
-        }
-    }
-
-    &__item {
-        display: grid;
-        grid-template-columns: 3fr 1fr;
-        align-items: center;
-        padding: 24px 0;
-        border-bottom: 1px solid #e5e5e5;
-    }
-
-    &__left {
-        display: flex;
-        gap: 32px;
-        flex: 1;
-    }
-
-    &__image {
-        width: 173px;
-        height: 173px;
-        object-fit: cover;
-        border-radius: 0;
-    }
-
-    &__info {
-        display: flex;
-        flex-direction: column;
-        gap: 8px;
-        flex: 1;
-
-        h4 {
-            font-family: "Montserrat", sans-serif;
-            font-weight: 500;
-            font-size: 24px;
-            line-height: 100%;
-            letter-spacing: 0%;
-        }
-
-        .basket__description {
-            font-family: "Montserrat", sans-serif;
-            font-weight: 400;
-            font-size: 14px;
-            line-height: 100%;
-            letter-spacing: 0%;
-            color: #888;
-            max-width: 500px;
-        }
-
-        .basket__price {
-            font-family: "Montserrat", sans-serif;
-            font-weight: 500;
-            font-size: 24px;
-        }
-    }
-
-    &__link-box {
-        display: flex;
-        gap: 24px;
-
-        a {
-            font-size: 14px;
-            font-weight: 400;
-            color: #888;
-            text-decoration: none;
-            transition: 0.3s;
-
-            &:hover {
-                color: #000;
-            }
-        }
-    }
-
-    &__quantity {
-        width: 80px;
-        height: 44px;
-        text-align: center;
-        border: none;
-        border-radius: 8px;
-        background: #f0f0f0;
-        font-family: "Montserrat", sans-serif;
-        font-size: 18px;
-        font-weight: 400;
-        justify-self: center;
-
-        &:focus {
-            outline: 2px solid #000;
-        }
-    }
-
-    &__total {
-        display: flex;
-        justify-content: flex-end;
-        align-items: center;
-        gap: 16px;
-        padding-top: 20px;
-        margin-top: 20px;
-        border-top: 1px solid #999;
-
-        &-label {
-            font-family: "Montserrat", sans-serif;
-            font-weight: 400;
-            font-size: 24px;
-        }
-
-        &-price {
-            font-family: "Montserrat", sans-serif;
-            font-weight: 600;
-            font-size: 24px;
-        }
-    }
-
-    &__checkout {
-        display: block;
-        width: 100%;
-        padding: 12px;
-        border: 1px solid #000;
-        border-radius: 30px;
-        background: transparent;
-        color: #000;
-        font-family: "Montserrat", sans-serif;
-        font-size: 16px;
-        font-weight: 500;
-        cursor: pointer;
-        transition: all 0.3s;
-        margin-top: 24px;
-
-        &:hover {
-            background: #000;
-            color: #fff;
-        }
-    }
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 32px;
+  margin-top: 24px;
 }
 
-.offers__link {
-    display: inline-block;
-    margin-top: 32px;
-    color: #000;
-    text-decoration: underline;
-    font-weight: 500;
-
-    &:hover {
-        color: #555;
-    }
+.basket__content {
+  grid-column: span 8;
 }
 
-@media (max-width: 768px) {
-    .basket {
-        grid-template-columns: 1fr;
-        gap: 24px;
+.basket__bottom-buttons {
+  grid-column: span 8;
+  display: flex;
+  justify-content: flex-start;
+  gap: 32px;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: none;
+}
 
-        &__content {
-            grid-column: span 1;
-        }
+.basket__clear-btn,
+.basket__continue-btn {
+  background: transparent;
+  border: 1px solid #000;
+  border-radius: 50px;
+  padding: 10px 24px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #000;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s;
+}
 
-        &__form {
-            grid-column: span 1;
-            min-height: auto;
-        }
+.basket__clear-btn:hover,
+.basket__continue-btn:hover {
+  background: #000;
+  color: #fff;
+}
 
-        &__bottom-buttons {
-            grid-column: span 1;
-            flex-direction: column;
-            align-items: flex-start;
-            gap: 12px;
-        }
+.basket__form {
+  width: 379px;
+  height: 556px;
+  box-sizing: border-box;
+  background: #f7f6f6;
+  border-radius: 20px;
+  padding: 42px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  justify-self: end;
+  grid-column: span 4;
+}
 
-        &__item {
-            grid-template-columns: 1fr;
-            gap: 16px;
-        }
+.basket__form h3 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 100%;
+  text-align: center;
+  margin: 0 0 40px 0;
+}
 
-        &__left {
-            flex-direction: column;
-            align-items: flex-start;
-        }
+.basket__form-fields {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-top: 0;
+}
 
-        &__name-box {
-            display: none;
-        }
+.basket__form-fields input {
+  width: 100%;
+  height: 20px;
+  padding: 0 0 3px 0;
+  box-sizing: border-box;
+  border: none;
+  border-bottom: 0.5px solid #999;
+  background: transparent;
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #000;
+  text-align: left;
+}
 
-        &__image {
-            width: 100%;
-            max-width: 200px;
-            height: auto;
-        }
+.basket__form-fields input::placeholder {
+  color: #888;
+  text-align: left;
+  opacity: 1;
+}
 
-        &__quantity {
-            justify-self: flex-start;
-        }
+.basket__form-fields input:focus {
+  outline: none;
+  border-bottom: 1px solid #999;
+}
 
-        &__total {
-            flex-direction: column;
-            align-items: flex-end;
-            gap: 12px;
-        }
+.basket__form > div:last-child {
+  width: 100%;
+  margin-top: 64px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
 
-        &__checkout {
-            width: 100%;
-        }
+.basket__total {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+  border-top: none;
+}
 
-        .heading-big {
-            font-size: 36px;
-            line-height: 44px;
-            padding-top: 40px;
-        }
+.basket__total-label {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+}
 
-        .top-basket {
-            height: 250px;
-        }
-    }
+.basket__total-price {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 100%;
+}
+
+.basket__checkout {
+  display: block;
+  width: 100%;
+  height: 40px;
+  padding: 0;
+  box-sizing: border-box;
+  border: 1px solid #000;
+  border-radius: 20px;
+  background: transparent;
+  color: #000;
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 100%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 0;
+}
+
+.basket__checkout:hover {
+  animation: btn-pulse 1.5s ease-out 1 forwards;
+  background: #000;
+  color: #fff;
+}
+
+.basket__name-box {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e5e5e5;
+  margin-bottom: 24px;
+}
+
+.basket__name-box p {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #888;
+  line-height: 100%;
+}
+
+.basket__name-box p:last-child {
+  text-align: center;
+}
+
+.basket__item {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  align-items: center;
+  padding: 24px 0;
+  border: none;
+}
+
+.basket__item + .basket__item {
+  border-top: 1px solid #e5e5e5;
+}
+
+.basket__item:last-child {
+  border-bottom: none;
+}
+
+.basket__left {
+  display: flex;
+  gap: 32px;
+  flex: 1;
+}
+
+.basket__image {
+  width: 173px;
+  height: 173px;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.basket__info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.basket__info h4 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 100%;
+}
+
+.basket__info .basket__description {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  color: #888;
+  max-width: 500px;
+}
+
+.basket__info .basket__price {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+}
+
+.basket__link-box {
+  display: flex;
+  gap: 24px;
+}
+
+.basket__link-box a {
+  font-size: 14px;
+  font-weight: 400;
+  color: #888;
+  text-decoration: none;
+  border-bottom: 1px solid #e5e5e5;
+  transition: 0.3s;
+}
+
+.basket__link-box a:hover {
+  color: #000;
+}
+
+.basket__quantity {
+  width: 80px;
+  height: 44px;
+  text-align: center;
+  border: none;
+  border-radius: 8px;
+  background: #f0f0f0;
+  font-family: "Montserrat", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  justify-self: center;
+  margin: 0;
+}
+
+.basket__quantity:focus {
+  outline: 2px solid #000;
 }

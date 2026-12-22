@@ -1,506 +1,316 @@
 @media (max-width: 767px) {
-    .center {
-        padding-left: 16px;
-        padding-right: 16px;
-    }
+  .center {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
 
-    .header {
-        flex-wrap: wrap;
-        gap: 16px;
-        justify-content: space-between;
-        padding-top: 32px;
-        border-bottom: none;
-    }
+  .main {
+    padding-top: 16px;
+    padding-bottom: 0;
+  }
 
-    .logo img {
-        width: 99px;
-    }
+  .categories,
+  .offers,
+  .catalog {
+    margin: 0;
+    padding: 0 0 32px 0;
+  }
 
-    .header__nav {
-        display: none;
-    }
+  .categories__title,
+  .offers__title,
+  .catalog__title {
+    font-size: 24px;
+    line-height: 100%;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 16px;
+    text-align: left;
+  }
 
-    .header__input {
-        display: none;
-    }
+  .header {
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: space-between;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    border-bottom: none;
+  }
 
-    .menu-mob {
-        display: flex;
-        align-items: center;
-        gap: 24px;
-    }
+  .logo img {
+    width: 99px;
+  }
 
-    .hero-page {
-        height: 735px;
-    }
+  .header__nav,
+  .header__input {
+    display: none;
+  }
 
-    .hero-page__title {
-        font-family: "Montserrat", sans-serif;
-        font-weight: 600;
-        font-size: 48px;
-        line-height: 100%;
-        letter-spacing: 0%;
-        text-align: center;
-        padding-top: 24px;
-        padding-bottom: 16px;
-    }
+  .menu-mob {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
 
-    .hero-page__subtitle {
-        font-size: 16px;
-        line-height: 24px;
-        text-align: center;
-    }
+  .hero-page {
+    min-height: 500px;
+  }
 
-    .hero-page__link {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        font-size: 14px;
-        color: #fff;
-        text-decoration: underline;
-    }
+  .hero-page__title {
+    font-size: 40px;
+    line-height: 48px;
+    text-align: center;
+  }
 
-    .main {
-        padding-top: 16px;
-    }
+  .hero-page__subtitle {
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+  }
 
-    .categories {
-        margin-top: 0;
-        padding-top: 16px;
-        padding-bottom: 16px;
-    }
+  .hero-page__link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 14px;
+  }
 
-    .categories__title {
-        font-family: "Montserrat", sans-serif;
-        font-weight: 600;
-        font-size: 24px;
-        line-height: 100%;
-        letter-spacing: 0%;
-        margin-bottom: 16px;
-        margin-top: 0;
-        text-align: left;
-    }
+  .categories__list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
 
-    .categories__list {
-        display: flex;
-        flex-direction: column;
-        gap: 16px;
-    }
+  .categories__item {
+    width: 100%;
+    max-width: 343px;
+  }
 
-    .categories__item {
-        width: 100%;
-    }
+  .categories__image {
+    width: 100%;
+    height: 244px;
+    object-fit: cover;
+  }
 
-    .categories__image {
-        width: 100%;
-        height: 244px;
-        object-fit: cover;
-    }
+  .categories__name {
+    font-size: 28px;
+    font-weight: 600;
+    white-space: nowrap;
+    text-align: center;
+  }
 
-    .categories__item:nth-child(3),
-    .categories__item:nth-child(4),
-    .categories__item:nth-child(5) {
-        grid-column: auto;
-        width: 100%;
-    }
+  .offers__wrapper,
+  .catalog__wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+  }
 
-    .categories__item:nth-child(3) .categories__image,
-    .categories__item:nth-child(4) .categories__image,
-    .categories__item:nth-child(5) .categories__image {
-        width: 100%;
-        height: 375px;
-        object-fit: cover;
-    }
+  .offers__card,
+  .catalog__card {
+    width: 100%;
+    max-width: 343px;
+    text-align: left;
+  }
 
-    .categories__name {
-        font-size: 28px;
-        font-weight: 600;
-        white-space: nowrap;
-        text-align: center;
-    }
-    
-    .offers,
-    .catalog {
-        padding-top: 16px;
-        padding-bottom: 8px;
-        margin-bottom: 8px;
-    }
+  .offers__image,
+  .catalog__image {
+    width: 100%;
+    height: auto;
+    margin-bottom: 16px;
+  }
 
-    .offers__title {
-        font-family: "Montserrat", sans-serif;
-        font-weight: 600;
-        font-size: 24px;
-        line-height: 100%;
-        letter-spacing: 0%;
-        margin-top: 24px;
-        margin-bottom: 16px;
-        text-align: left;
-    }
+  .offers__product-title,
+  .catalog__product-title,
+  .offers__price-new,
+  .catalog__price-new {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 100%;
+  }
 
-    .catalog {
-        margin-top: 32px;
-        margin-bottom: 32px;
-    }
+  .offers__description,
+  .catalog__description {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 100%;
+  }
 
-    .catalog__title {
-        font-family: "Montserrat", sans-serif;
-        font-weight: 600;
-        font-size: 24px;
-        line-height: 100%;
-        letter-spacing: 0%;
-        margin-top: 32px;
-        margin-bottom: 32px;
-        text-align: left;
-    }
+  .offers__price-old {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 100%;
+  }
 
-    .offers__wrapper,
-    .catalog__wrapper {
-        grid-template-columns: 1fr;
-        gap: 24px;
-    }
+  .offers__link,
+  .catalog__link,
+  .catalog__more {
+    margin-top: 16px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 100%;
+  }
 
-    .offers__card,
-    .catalog__card {
-        width: 100%;
-        text-align: left;
-    }
+  .catalog-banner {
+    height: 200px;
+  }
 
-    .offers__description,
-    .catalog__description {
-        font-family: "Montserrat", sans-serif;
-        font-weight: 400;
-        font-size: 12px;
-        line-height: 100%;
-    }
+  .catalog-banner__title {
+    font-size: 32px;
+    line-height: 40px;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+  }
 
-    .offers__product-title,
-    .catalog__product-title,
-    .offers__price-new,
-    .catalog__price-new {
-        font-family: "Montserrat", sans-serif;
-        font-weight: 500;
-        font-size: 18px;
-        line-height: 100%;
-    }
+  .catalog-controls {
+    flex-direction: column;
+    gap: 12px;
+    padding-left: 0;
+  }
 
-    .offers__price-old {
-        font-family: "Montserrat", sans-serif;
-        font-weight: 500;
-        font-size: 16px;
-        line-height: 100%;
-        color: #888;
-        text-decoration: line-through;
-    }
+  .filtering-form {
+    width: 100%;
+    height: auto;
+    max-height: 80vh;
+    left: 0;
+    right: 0;
+    top: 60px;
+    padding: 20px;
+    overflow-y: auto;
+    flex-direction: column;
+    gap: 20px;
+  }
 
-    .offers__link,
-    .catalog__link {
-        font-family: "Montserrat", sans-serif;
-        font-weight: 400;
-        font-size: 14px;
-        line-height: 100%;
-        text-decoration: underline;
-        display: inline-block;
-        margin-top: 16px;
-        color: #000;
-    }
+  .top-basket {
+    height: 200px;
+    padding-top: 0;
+  }
 
-    .offers__image,
-    .catalog__image {
-        margin-bottom: 16px;
-        height: 226px;
-    }
+  .heading-big {
+    font-size: 32px;
+    line-height: 40px;
+    margin-top: 50px;
+    text-align: center;
+  }
 
-    .catalog-banner {
-        height: 400px;
-    }
+  .basket {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 8px;
+  }
 
-    .catalog-banner__title {
-        font-family: "Montserrat", sans-serif;
-        font-weight: 600;
-        font-size: 48px;
-        line-height: 48px;
-        top: 160px;
-        left: 50%;
-        transform: translateX(-50%);
-        text-align: center;
-    }
+  .basket__content {
+    grid-column: span 1;
+  }
 
-    .catalog-top {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 16px;
-    }
-    
-    .catalog-controls {
-        width: 100%;
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
-        align-items: flex-start;
-        gap: 16px;
-        padding-left: 16px;
-    }
-    
-    .catalog__select {
-        order: 1;
-        width: 203px;
-        font-family: "Montserrat", sans-serif;
-        font-size: 14px;
-        font-weight: 400;
-        appearance: none;
-        -webkit-appearance: none;
-        align-self: flex-start;
-    }
+  .basket__form {
+    grid-column: span 1;
+    width: 100%;
+    max-width: 343px;
+    height: auto;
+    min-height: auto;
+    padding: 32px 20px;
+    margin: 0 auto;
+    justify-self: center;
+  }
 
-    .filter-wrapper {
-        order: 2;
-        width: auto;
-        align-self: flex-start;
-    }
+  .basket__form h3 {
+    margin-bottom: 24px;
+  }
 
-    .filter-button {
-        width: auto;
-        font-weight: 500;
-    }
+  .basket__form > div:last-child {
+    margin-top: 40px;
+  }
 
-    .filtering-form {
-        position: absolute;
-        top: 50px;
-        left: 0;
-        width: 286.5px;
-        height: auto;
-        max-height: 910px;
-        padding: 40px 48px;
-        box-sizing: border-box;
-        background: #fff;
-        z-index: 100;
-        display: flex;
-        flex-direction: column;
-        gap: 24px;
-        overflow-y: auto;
-    }
+  .basket__item {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    text-align: left;
+  }
 
-    .filter-column-left,
-    .filter-column-right {
-        display: block;
-        width: 100%;
-    }
+  .basket__left {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 
-    .filtering-form .filter-group {
-        width: 100%;
-        margin: 0;
-    }
+  .basket__image {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+  }
 
-    .filtering-form .filter-legend {
-        margin-bottom: 12px;
-    }
-    
-    .filtering-form .filter-option {
-        font-size: 14px;
-    }
-    
-    .filter-apply {
-        width: 100%;
-        margin-top: 40px;
-    }
+  .basket__bottom-buttons {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
 
-    .top-basket {
-        height: 400px;
-    }
+  .basket__name-box {
+    display: none;
+  }
 
-    .heading-big {
-        font-family: "Montserrat", sans-serif;
-        font-weight: 600;
-        font-size: 56px;
-        line-height: 68px;
-        padding-top: 70px;
-        text-align: center;
-    }
+  .basket__quantity {
+    justify-self: start;
+    margin: 0;
+  }
 
-    .basket {
-        grid-template-columns: 1fr;
-        gap: 16px;
-        margin-top: 8px;
-    }
+  .basket__total {
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+  }
 
-    .basket__content {
-        grid-column: span 1;
-    }
+  .basket__checkout {
+    width: 100%;
+  }
 
-    .basket__form {
-        grid-column: span 1;
-        width: 100%;
-        max-width: 343px; 
-        height: auto;
-        min-height: auto;
-        padding: 32px 20px;
-        border-radius: 20px;
-        box-sizing: border-box;
-        justify-content: flex-start; 
-        justify-self: center;
-        margin: 0 auto;
-        gap: 32px;
-    }
+  .footer__container {
+    display: grid;
+    grid-template-columns: 120px 140px;
+    column-gap: 60px;
+    justify-content: center;
+    padding-top: 24px;
+    padding-bottom: 24px;
+  }
 
-    .basket__item {
-        grid-template-columns: 1fr;
-        gap: 16px;
-        text-align: left;
-        align-self: start;
-    }
+  .footer__column:first-child {
+    display: none;
+  }
 
-    .basket__left {
-        text-align: left;
-        align-self: start;
-    }
+  .footer__column:nth-child(2) {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+  }
 
-    .basket__image {
-        width: 100%;
-        max-width: 200px;
-        height: auto;
-        display: none;
-    }
+  .footer__column:nth-child(3) {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+  }
 
-    .basket__bottom-buttons {
-        flex-direction: row;
-        gap: 12px;
-    }
+  .footer__column:last-child {
+    grid-column: 1 / 3;
+    grid-row: 2 / 3;
+    margin-top: 20px;
+    text-align: center;
+  }
 
-    .basket__name-box {
-        display: none;
-    }
+  .footer__heading {
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 16px;
+  }
 
-    .basket__total {
-        display: grid;
-        grid-template-columns: auto 1fr;
-        align-items: center;
-         justify-content: center;
-        gap: 16px;
-    }
-    
-    .basket__total-label {
-        font-family: "Montserrat", sans-serif;
-        font-weight: 400;
-        font-size: 20px;
-        white-space: nowrap;
-    }
-    
-    .basket__total-price {
-        font-family: "Montserrat", sans-serif;
-        font-weight: 500;
-        font-size: 20px;
-        white-space: nowrap;
-        text-align: right;
-    }
+  .footer__subscribe-input,
+  .footer__subscribe-button {
+    width: 100%;
+    max-width: 280px;
+  }
 
-    .basket__quantity {
-        grid-column: 2;
-        grid-row: 1;
-        align-self: start;
-        margin-top: 4px;
-    }
-
-    .basket__checkout {
-        margin-top: 16px;
-    }
-
-    .basket__info h4,
-    .basket__info .basket__price {
-        font-family: "Montserrat", sans-serif;
-        font-weight: 500;
-        font-size: 16px;
-        line-height: 100%;
-    }
-
-    .basket__clear-btn,
-    .basket__continue-btn {
-        width: 166px;
-        height: 37px;
-        border-radius: 50px;
-        border-width: 1px solid #000;
-        font-family: "Montserrat", sans-serif;
-        font-weight: 400;
-        font-size: 12px;
-        line-height: 1;
-        white-space: nowrap;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        box-sizing: border-box;
-        flex-shrink: 0;
-    }
-
-    .footer__container {
-        display: grid;
-        grid-template-columns: 120px 140px;
-        column-gap: 60px;
-        justify-content: center;
-        padding: 24px 0;
-    }
-
-    .footer__column:first-child {
-        display: none;
-    }
-
-    .footer__column:nth-child(2) {
-        grid-column: 1 / 2;
-        grid-row: 1 / 2;
-    }
-  
-    .footer__column:nth-child(3) {
-        grid-column: 2 / 3;
-        grid-row: 1 / 2;
-    }
-    
-    .footer__column:last-child {
-        grid-column: 1 / 3;
-        grid-row: 2 / 3;
-        margin-top: 20px;
-        text-align: center;
-    }
-    
-    .footer__heading {
-        font-family: "Montserrat", sans-serif;
-        font-weight: 600;
-        font-size: 24px;
-        line-height: 100%;
-        margin-bottom: 16px;
-    }
-
-    .footer__subscribe-input {
-        font-family: "Montserrat", sans-serif;
-        color: #000;
-        background: #fff;
-        border: 1px solid #d0d0d0;
-        width: 100%;
-        font-size: 14px;
-    }
-
-    .footer__subscribe-input::placeholder {
-        color: #888;
-    }
-
-    .footer__subscribe-button {
-        font-family: "Montserrat", sans-serif;
-        background: rgba(222, 215, 215, 0.41);
-        color: #000;
-        border: none;
-        border-radius: 20px;
-        padding: 12px 0;
-        width: 100%;
-        max-width: 280px;
-        cursor: pointer;
-        transition: all 0.3s ease;
-    }
-
-    .footer__subscribe-button:hover {
-        background: #000;
-        color: #fff;
-    }
-
-    .footer__subscribe-text {
-        text-align: center;
-        font-size: 12px;
-        color: #333;
-    }
+  .footer__subscribe-text {
+    text-align: center;
+  }
 }
